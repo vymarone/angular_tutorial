@@ -1,0 +1,10 @@
+<section class="">
+    <form >
+        <input type="text" placeholder="filterbycity" >
+        <button class="primary" type="button">Search</button>
+    </form>    
+</section>
+<section class="results" >
+    <!--  -->
+    <app-housing-location *ngFor="let i of housingLocationList" [a]="i"></app-housing-location>
+</section>
